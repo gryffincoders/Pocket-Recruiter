@@ -34,7 +34,7 @@ def scrape_job_logic(url: str):
 #  TASK 1: COVER LETTER AGENT (LangGraph)
 # ==========================================
 
-# ⚠️ 'total=False' allows us to start with missing data (like job_description)
+
 class AgentState(TypedDict, total=False):
     resume_text: str
     job_url: str
